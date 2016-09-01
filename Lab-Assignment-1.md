@@ -8,7 +8,7 @@
 
 4. Created a document with the screenshots of respective tasks
 
-Document of Lab Assignment - 1 can be found at [GitLinkForLabAssignment-1](https://github.com/MalineniAnusha/Lab-Assignments/Documentation)
+Document of Lab Assignment - 1 can be found at [GitHub Documentation Link](https://github.com/MalineniAnusha/Lab-Assignments/tree/master/Lab-Assignment-1/Documentation)
 
 
 

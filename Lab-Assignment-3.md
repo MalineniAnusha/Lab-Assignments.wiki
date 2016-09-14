@@ -28,8 +28,6 @@ On launching the application, user can see a login page where they can use their
 
 ![login_page](https://github.com/MalineniAnusha/Lab-Assignments/blob/master/Lab-Assignment-3/Documentation/1.png)
 
-
-
 When clicked on facebook button, it asks user to enter their facebook credentials inorder to authorise the app.
 
 ![fb_credentials](https://github.com/MalineniAnusha/Lab-Assignments/blob/master/Lab-Assignment-3/Documentation/3.png)

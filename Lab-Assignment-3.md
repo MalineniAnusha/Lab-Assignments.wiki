@@ -50,7 +50,7 @@ Here user should click on the microphone button to start recording the speech, a
 
 ![No_speech](https://github.com/MalineniAnusha/Lab-Assignments/blob/master/Lab-Assignment-3/Documentation/6.png)
 
-After clicking on microphone button, user can start recording their speech. Text in yellow color indicates that text is recorded but not analysed.
+After clicking on microphone button, user can start recording their speech. Text in yellow color indicates that text is recorded but not analysed. This analysation is done using Speech-to-text API.
 
 ![recorded_text](https://github.com/MalineniAnusha/Lab-Assignments/blob/master/Lab-Assignment-3/Documentation/7.png)
 
@@ -58,7 +58,7 @@ Waiting for some nano seconds we can observe that yellow color is changed to bla
 
 ![analysing_text](https://github.com/MalineniAnusha/Lab-Assignments/blob/master/Lab-Assignment-3/Documentation/8.png)
 
-After the text color is changed to black color, then user can find the sentiment of the recorded speech. The analysis of the sentiment is given in tabular format.
+After the text color is changed to black color, then user can find the sentiment of the recorded speech. The analysis of the sentiment is given in tabular format. This analysation is done with the help of Alchemy API.
 
 ![sentiment](https://github.com/MalineniAnusha/Lab-Assignments/blob/master/Lab-Assignment-3/Documentation/9.png)
 

@@ -13,7 +13,7 @@ The main objective of this application is to get an overview to implement an cor
 
 **TASK :**
 
-1. Use at least one cordova plugin related to your project
+1.  Use at least one cordova plugin related to your project
 2.  Use Yslow to analyse the performance of all your htmls
 3.  Deploy your application to your android device
 
@@ -34,7 +34,7 @@ When clicked on Facebook Login, it asks for facebook credentials and permission 
 
 <img src="https://github.com/MalineniAnusha/Lab-Assignments/blob/master/Lab-Assignment-7/Documentation/3.png" height="500dp"/>
 
-After successful login, home page looks likes below
+After successful login, home page looks like below
 
 <img src="https://github.com/MalineniAnusha/Lab-Assignments/blob/master/Lab-Assignment-7/Documentation/4.png" height="500dp"/>
 
@@ -68,7 +68,7 @@ Here we can observe at the top left corner, the total cost of the items added to
 
 <img src="https://github.com/MalineniAnusha/Lab-Assignments/blob/master/Lab-Assignment-7/Documentation/12.png" height="500dp"/>
 
-When user clicks on the action button, it indicated that the item is already bought and so we can observe the difference between the costs at the top.
+When user clicks on the action button, it indicates that the item is already bought and so we can observe the difference between the costs at the top.
 
 <img src="https://github.com/MalineniAnusha/Lab-Assignments/blob/master/Lab-Assignment-7/Documentation/13.png" height="500dp"/>
 
